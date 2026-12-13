@@ -1,0 +1,1602 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flamengo 2027//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flamengo 2027 · todos os jogos
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:2027-01-13-car@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:⚽ Flamengo x Boavista (prov.)
+DESCRIPTION:Carioca · data provisória/data-base\nAdversário: Boavista\
+ nHorário: a definir\nLocal: Mangueirão\, Belém (PA) (a confirmar) · 
+ Fora do Sudeste\nMando: Mandante\nDia: meio de semana\nEu vou?: Pouquís
+ simo provável (5%)\nCarioca · 1ª rodada · jogo em Belém (PA)\, mand
+ o vendido · aguarda confirmação da FERJ · horário a definir
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Flamengo x Boavista amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Flamengo x Boavista hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-17-car@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:⚽ Portuguesa x Flamengo (prov.)
+DESCRIPTION:Carioca · data provisória/data-base\nAdversário: Portugues
+ a\nHorário: a definir\nLocal: Arena da Amazônia\, Manaus (AM) (a confi
+ rmar) · Fora do Sudeste\nMando: Visitante\nDia: fim de semana\nEu vou?:
+  Pouquíssimo provável (5%)\nCarioca · 2ª rodada · jogo em Manaus (A
+ M) · aguarda confirmação da FERJ · horário a definir
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Portuguesa x Flamengo amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Portuguesa x Flamengo hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-20-car@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:⚽ Americano x Flamengo (prov.)
+DESCRIPTION:Carioca · data provisória/data-base\nAdversário: Americano
+ \nHorário: a definir\nLocal: Kleber Andrade\, Cariacica (ES) (a confirm
+ ar) · Sudeste (fora do RJ)\nMando: Visitante\nDia: meio de semana\nEu v
+ ou?: Pouquíssimo provável (5%)\nCarioca · 3ª rodada · jogo em Caria
+ cica (ES) · aguarda confirmação da FERJ · horário a definir
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Americano x Flamengo amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Americano x Flamengo hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-23-car@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:⚽ Flamengo x Madureira (prov.)
+DESCRIPTION:Carioca · data provisória/data-base\nAdversário: Madureira
+ \nHorário: a definir\nLocal: Maracanã (a confirmar) · RJ\nMando: Mand
+ ante\nDia: fim de semana\nEu vou?: Certo (100%)\nCarioca · 4ª rodada 
+ · data a definir pela FERJ (janela 23–24/01\; Supercopa em 24/01)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Flamengo x Madureira amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Flamengo x Madureira hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-24-sup@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:⚽ Supercopa Rei: Flamengo x Palmeiras
+DESCRIPTION:Supercopa do Brasil\nAdversário: Palmeiras\nHorário: a defi
+ nir\nLocal: a definir\nMando: Campo neutro\nDia: fim de semana\nEu vou?:
+  Local a definir\nJogo único · local a definir
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Supercopa Rei: Flamengo x Palmeiras amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Supercopa Rei: Flamengo x Palmeiras hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-27-bra@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:⚽ Brasileirão · rodada 1 (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
+ o de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e 
+ horário ainda não divulgados
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 1 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 1 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-30-car@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:⚽ Botafogo x Flamengo (prov.)
+DESCRIPTION:Carioca · data provisória/data-base\nAdversário: Botafogo\
+ nHorário: a definir\nLocal: Nilton Santos (a confirmar) · RJ\nMando: V
+ isitante\nDia: fim de semana\nEu vou?: Certo (100%)\nCarioca · 5ª roda
+ da · dia 30 ou 31/01 e horário a definir
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Botafogo x Flamengo amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Botafogo x Flamengo hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-03-bra@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:⚽ Brasileirão · rodada 2 (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
+ o de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e 
+ horário ainda não divulgados
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 2 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 2 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-06-car@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:⚽ Flamengo x Fluminense (prov.)
+DESCRIPTION:Carioca · data provisória/data-base\nAdversário: Fluminens
+ e\nHorário: a definir\nLocal: Maracanã (a confirmar) · RJ\nMando: Man
+ dante\nDia: fim de semana\nEu vou?: Certo (100%)\nCarioca · 6ª rodada 
+ · dia 6 ou 7/02 e horário a definir
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Flamengo x Fluminense amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Flamengo x Fluminense hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-10-bra@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:⚽ Brasileirão · rodada 3 (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
+ o de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e 
+ horário ainda não divulgados
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 3 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 3 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-13-car@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:⚽ Carioca · quartas de final (jogo único) (se classificar)
+DESCRIPTION:Carioca · data provisória/data-base\nAdversário: a definir
+ \nHorário: a definir\nLocal: RJ\nMando: a definir\nDia: fim de semana\n
+ Eu vou?: Certo (100%)\n13–14/02 · se classificar · adversário e est
+ ádio após a Taça Guanabara
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carioca · quartas de final (jogo único) amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carioca · quartas de final (jogo único) hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-17-bra@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:⚽ Brasileirão · rodada 4 (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
+ o de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e 
+ horário ainda não divulgados · dia estimado a partir do PDF
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 4 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 4 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-20-car@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:⚽ Carioca · semifinal\, ida (se classificar)
+DESCRIPTION:Carioca · data provisória/data-base\nAdversário: a definir
+ \nHorário: a definir\nLocal: RJ\nMando: a definir\nDia: fim de semana\n
+ Eu vou?: Certo (100%)\n20–21/02 · se classificar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carioca · semifinal\, ida amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carioca · semifinal\, ida hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-24-cdb@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:⚽ Copa do Brasil · 5ª fase\, ida (entrada do Flamengo) (prov.
+ )
+DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a 
+ definir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: m
+ eio de semana\nEu vou?: Local a definir\n1ª janela da CBF (clubes diret
+ o na fase de grupos da Libertadores)\; adversário após sorteio
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Copa do Brasil · 5ª fase\, ida (entrada do Flamengo) amanh
+ ã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Copa do Brasil · 5ª fase\, ida (entrada do Flamengo) hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-car@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:⚽ Carioca · semifinal\, volta (se classificar)
+DESCRIPTION:Carioca · data provisória/data-base\nAdversário: a definir
+ \nHorário: a definir\nLocal: RJ\nMando: a definir\nDia: fim de semana\n
+ Eu vou?: Certo (100%)\n27–28/02 · se classificar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carioca · semifinal\, volta amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carioca · semifinal\, volta hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-03-cdb@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:⚽ Copa do Brasil · 5ª fase\, volta (prov.)
+DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a 
+ definir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: m
+ eio de semana\nEu vou?: Local a definir\nData-base da CBF
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Copa do Brasil · 5ª fase\, volta amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Copa do Brasil · 5ª fase\, volta hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-06-car@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:⚽ Carioca · final (jogo único) (se classificar)
+DESCRIPTION:Carioca · data provisória/data-base\nAdversário: a definir
+ \nHorário: a definir\nLocal: RJ\nMando: a definir\nDia: fim de semana\n
+ Eu vou?: Certo (100%)\n06–07/03 · se classificar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carioca · final (jogo único) amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carioca · final (jogo único) hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-10-bra@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:⚽ Brasileirão · rodada 5 (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
+ o de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e 
+ horário ainda não divulgados · dia estimado a partir do PDF
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 5 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 5 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-14-bra@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:⚽ Brasileirão · rodada 6 (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
+  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
+ orário ainda não divulgados
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 6 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 6 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-21-bra@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:⚽ Brasileirão · rodada 7 (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
+  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
+ orário ainda não divulgados
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 7 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 7 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-31-bra@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:⚽ Brasileirão · rodada 8 (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
+ o de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e 
+ horário ainda não divulgados · dia estimado a partir do PDF
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 8 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 8 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-04-bra@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:⚽ Brasileirão · rodada 9 (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
+  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
+ orário ainda não divulgados
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 9 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 9 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-07-lib@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:⚽ Libertadores · fase de grupos\, rodada 1 (prov.)
+DESCRIPTION:Libertadores · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
+ o de semana\nEu vou?: Local a definir\nData-base da CBF/Conmebol\; adver
+ sário após o sorteio
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Libertadores · fase de grupos\, rodada 1 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Libertadores · fase de grupos\, rodada 1 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-11-bra@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:⚽ Brasileirão · rodada 10 (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
+  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
+ orário ainda não divulgados
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 10 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 10 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-14-lib@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:⚽ Libertadores · fase de grupos\, rodada 2 (prov.)
+DESCRIPTION:Libertadores · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
+ o de semana\nEu vou?: Local a definir\nData-base\; adversário após o s
+ orteio
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Libertadores · fase de grupos\, rodada 2 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Libertadores · fase de grupos\, rodada 2 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-18-bra@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:⚽ Brasileirão · rodada 11 (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
+  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
+ orário ainda não divulgados
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 11 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 11 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-25-bra@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:⚽ Brasileirão · rodada 12 (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
+  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
+ orário ainda não divulgados
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 12 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 12 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-28-lib@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:⚽ Libertadores · fase de grupos\, rodada 3 (prov.)
+DESCRIPTION:Libertadores · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
+ o de semana\nEu vou?: Local a definir\nData-base\; adversário após o s
+ orteio
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Libertadores · fase de grupos\, rodada 3 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Libertadores · fase de grupos\, rodada 3 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-02-bra@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:⚽ Brasileirão · rodada 13 (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
+  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
+ orário ainda não divulgados
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 13 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 13 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-05-lib@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:⚽ Libertadores · fase de grupos\, rodada 4 (prov.)
+DESCRIPTION:Libertadores · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
+ o de semana\nEu vou?: Local a definir\nData-base\; adversário após o s
+ orteio
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Libertadores · fase de grupos\, rodada 4 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Libertadores · fase de grupos\, rodada 4 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-09-bra@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:⚽ Brasileirão · rodada 14 (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
+  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
+ orário ainda não divulgados
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 14 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 14 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-12-cdb@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:⚽ Copa do Brasil · oitavas\, ida (est.) (se classificar)
+DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a 
+ definir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: m
+ eio de semana\nEu vou?: Local a definir\n1ª janela (estádios cedidos 
+ à Copa Feminina jogam aqui)\; se classificar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Copa do Brasil · oitavas\, ida (est.) amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Copa do Brasil · oitavas\, ida (est.) hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-16-bra@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:⚽ Brasileirão · rodada 15 (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
+  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
+ orário ainda não divulgados
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 15 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 15 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-19-lib@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:⚽ Libertadores · fase de grupos\, rodada 5 (prov.)
+DESCRIPTION:Libertadores · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
+ o de semana\nEu vou?: Local a definir\nData-base\; adversário após o s
+ orteio
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Libertadores · fase de grupos\, rodada 5 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Libertadores · fase de grupos\, rodada 5 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-23-bra@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:⚽ Brasileirão · rodada 16 (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
+  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
+ orário ainda não divulgados
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 16 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 16 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-26-lib@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:⚽ Libertadores · fase de grupos\, rodada 6 (prov.)
+DESCRIPTION:Libertadores · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
+ o de semana\nEu vou?: Local a definir\nÚltima rodada · data-base
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Libertadores · fase de grupos\, rodada 6 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Libertadores · fase de grupos\, rodada 6 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-30-bra@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:⚽ Brasileirão · rodada 17 (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
+  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
+ orário ainda não divulgados
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 17 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 17 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-02-cdb@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:⚽ Copa do Brasil · oitavas\, volta (est.) (se classificar)
+DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a 
+ definir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: m
+ eio de semana\nEu vou?: Local a definir\n1ª janela\; se classificar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Copa do Brasil · oitavas\, volta (est.) amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Copa do Brasil · oitavas\, volta (est.) hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-06-bra@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:⚽ Brasileirão · rodada 18 (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
+  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
+ orário ainda não divulgados
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 18 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 18 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-17-bra@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:⚽ Brasileirão · rodada 19 (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
+ o de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e 
+ horário ainda não divulgados
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 19 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 19 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-20-cdb@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:⚽ Copa do Brasil · oitavas\, ida (2ª janela) (prov.)
+DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a 
+ definir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: f
+ im de semana\nEu vou?: Local a definir\nAlternativa se o estádio não f
+ or cedido
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Copa do Brasil · oitavas\, ida (2ª janela) amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Copa do Brasil · oitavas\, ida (2ª janela) hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-23-cdb@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:⚽ Copa do Brasil · oitavas\, volta (2ª janela) (prov.)
+DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a 
+ definir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: m
+ eio de semana\nEu vou?: Local a definir\nAlternativa se o estádio não 
+ for cedido
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Copa do Brasil · oitavas\, volta (2ª janela) amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Copa do Brasil · oitavas\, volta (2ª janela) hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-23-bra@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:⚽ Brasileirão · rodada 20 (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
+ o de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e 
+ horário ainda não divulgados · dia estimado a partir do PDF
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 20 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 20 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-01-bra@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:⚽ Brasileirão · rodada 21 (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
+  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
+ orário ainda não divulgados
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 21 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 21 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-04-bra@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:⚽ Brasileirão · rodada 22 (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
+ o de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e 
+ horário ainda não divulgados
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 22 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 22 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-08-bra@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:⚽ Brasileirão · rodada 23 (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
+  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
+ orário ainda não divulgados
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 23 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 23 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-11-lib@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:⚽ Libertadores · oitavas de final (ida) (prov.)
+DESCRIPTION:Libertadores · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
+ o de semana\nEu vou?: Local a definir\nSe classificar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Libertadores · oitavas de final (ida) amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Libertadores · oitavas de final (ida) hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-15-bra@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:⚽ Brasileirão · rodada 24 (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
+  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
+ orário ainda não divulgados
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 24 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 24 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-18-lib@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:⚽ Libertadores · oitavas de final (volta) (prov.)
+DESCRIPTION:Libertadores · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
+ o de semana\nEu vou?: Local a definir\nSe classificar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Libertadores · oitavas de final (volta) amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Libertadores · oitavas de final (volta) hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-22-cdb@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:⚽ Copa do Brasil · quartas\, ida (prov.)
+DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a 
+ definir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: f
+ im de semana\nEu vou?: Local a definir\nSe classificar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Copa do Brasil · quartas\, ida amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Copa do Brasil · quartas\, ida hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-25-bra@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:⚽ Brasileirão · rodada 25 (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
+ o de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e 
+ horário ainda não divulgados
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 25 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 25 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-29-cdb@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:⚽ Copa do Brasil · quartas\, volta (prov.)
+DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a 
+ definir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: f
+ im de semana\nEu vou?: Local a definir\nSe classificar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Copa do Brasil · quartas\, volta amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Copa do Brasil · quartas\, volta hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-01-bra@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:⚽ Brasileirão · rodada 26 (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
+ o de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e 
+ horário ainda não divulgados
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 26 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 26 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-05-bra@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:⚽ Brasileirão · rodada 27 (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
+  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
+ orário ainda não divulgados
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 27 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 27 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-08-lib@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:⚽ Libertadores · quartas de final (ida) (prov.)
+DESCRIPTION:Libertadores · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
+ o de semana\nEu vou?: Local a definir\nSe classificar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Libertadores · quartas de final (ida) amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Libertadores · quartas de final (ida) hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-12-bra@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:⚽ Brasileirão · rodada 28 (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
+  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
+ orário ainda não divulgados
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 28 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 28 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-15-lib@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:⚽ Libertadores · quartas de final (volta) (prov.)
+DESCRIPTION:Libertadores · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
+ o de semana\nEu vou?: Local a definir\nSe classificar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Libertadores · quartas de final (volta) amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Libertadores · quartas de final (volta) hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-19-bra@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:⚽ Brasileirão · rodada 29 (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
+  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
+ orário ainda não divulgados
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 29 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 29 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-07-bra@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:⚽ Brasileirão · rodada 30 (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
+ o de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e 
+ horário ainda não divulgados
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 30 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 30 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-10-bra@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:⚽ Brasileirão · rodada 31 (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
+  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
+ orário ainda não divulgados
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 31 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 31 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-13-lib@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271014
+SUMMARY:⚽ Libertadores · semifinal (ida) (prov.)
+DESCRIPTION:Libertadores · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
+ o de semana\nEu vou?: Local a definir\nSe classificar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Libertadores · semifinal (ida) amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Libertadores · semifinal (ida) hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-17-bra@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+SUMMARY:⚽ Brasileirão · rodada 32 (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
+  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
+ orário ainda não divulgados
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 32 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 32 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-20-lib@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:⚽ Libertadores · semifinal (volta) (prov.)
+DESCRIPTION:Libertadores · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
+ o de semana\nEu vou?: Local a definir\nSe classificar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Libertadores · semifinal (volta) amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Libertadores · semifinal (volta) hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-24-bra@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:⚽ Brasileirão · rodada 33 (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
+  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
+ orário ainda não divulgados
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 33 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 33 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-27-bra@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:⚽ Brasileirão · rodada 34 (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
+ o de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e 
+ horário ainda não divulgados
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 34 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 34 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-31-cdb@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:⚽ Copa do Brasil · semifinal\, ida (prov.)
+DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a 
+ definir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: f
+ im de semana\nEu vou?: Local a definir\nSe classificar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Copa do Brasil · semifinal\, ida amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Copa do Brasil · semifinal\, ida hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-03-bra@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+SUMMARY:⚽ Brasileirão · rodada 35 (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
+ o de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e 
+ horário ainda não divulgados
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 35 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 35 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-07-cdb@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:⚽ Copa do Brasil · semifinal\, volta (prov.)
+DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a 
+ definir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: f
+ im de semana\nEu vou?: Local a definir\nSe classificar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Copa do Brasil · semifinal\, volta amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Copa do Brasil · semifinal\, volta hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-21-bra@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:⚽ Brasileirão · rodada 36 (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
+  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
+ orário ainda não divulgados
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 36 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 36 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-27-lib@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
+SUMMARY:⚽ Final da Libertadores (prov.)
+DESCRIPTION:Libertadores · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
+  de semana\nEu vou?: Local a definir\nSe classificar · jogo único
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Final da Libertadores amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Final da Libertadores hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-28-bra@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:⚽ Brasileirão · rodada 37 (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
+  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
+ orário ainda não divulgados
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 37 amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 37 hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-01-bra@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:⚽ Brasileirão · rodada 38 (final) (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
+ finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
+ o de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e 
+ horário ainda não divulgados
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 38 (final) amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brasileirão · rodada 38 (final) hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-05-cdb@fla2027
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+SUMMARY:⚽ Final da Copa do Brasil (se classificar)
+DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a 
+ definir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: f
+ im de semana\nEu vou?: Local a definir\nJogo único · se classificar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Final da Copa do Brasil amanhã
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Final da Copa do Brasil hoje
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
