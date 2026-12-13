@@ -51,7 +51,7 @@ select{flex:1;font-weight:700}
 .ch.p{background:transparent!important;border:1px dashed currentColor}
 .ch.p.car{color:var(--car)}.ch.p.sup{color:var(--sup)}.ch.p.lib{color:var(--lib)}.ch.p.cdb{color:var(--cdb)}.ch.p.bra{color:var(--bra)}
 .car.ch:not(.p){background:var(--car)}.sup.ch:not(.p){background:var(--sup)}.lib.ch:not(.p){background:var(--lib)}.cdb.ch:not(.p){background:var(--cdb)}.bra.ch:not(.p){background:var(--bra)}
-@media (max-width:640px){.ch{font-size:0;height:7px;padding:0}.hd{font-size:0;height:4px;background:var(--hol);border-radius:2px}.c{min-height:52px}}
+@media (max-width:640px){.ch{font-size:0;height:7px;padding:0}.hd{display:none}.c{min-height:52px}}
 h2{font-size:15px;margin:16px 0 6px}
 .l{background:var(--card);border:1px solid var(--ln);border-radius:10px;overflow:hidden}
 .r{display:flex;gap:10px;padding:9px 11px;border-top:1px solid var(--ln);align-items:flex-start}
@@ -103,6 +103,11 @@ h2.p-mes{font-size:13px;margin:2px 0 4px}
 .pn{padding:8px;margin-top:0}
 .pn.p-leg{font-size:12px;line-height:1.5}
 .foot{font-size:11px;margin:6px 0}
+:root{--hlbg:#fde6e7}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--hlbg:#4a1f22}}
+.c.hl:not(.today) .n{background:var(--hol);color:var(--card);border-radius:50%}
+#ls .r.hol{background:var(--hlbg);border-left:3px solid var(--hol)}
+.c.wk:not(.today) .n,.c.hl:not(.today) .n{color:var(--hol);font-size:12px;font-weight:700;background:none;border-radius:0}
 </style>
 </head>
 <body>
