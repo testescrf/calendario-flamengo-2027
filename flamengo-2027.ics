@@ -52,7 +52,7 @@ DTEND;VALUE=DATE:20270124
 SUMMARY:Flamengo x Madureira (prov.)
 DESCRIPTION:Carioca · data provisória/data-base\nAdversário: Madureira
  \nHorário: a definir\nLocal: Maracanã (a confirmar) · RJ\nMando: Mand
- ante\nDia: fim de semana\nEu vou?: Certo (100%)\nCarioca · 4ª rodada 
+ ante\nDia: fim de semana\nEu vou?: Certo (100%)\nCarioca · 4ª rodada
  · data a definir pela FERJ (janela 23–24/01\; Supercopa em 24/01)
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -72,11 +72,12 @@ UID:2027-01-27-bra@fla2027
 DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
-SUMMARY:Brasileirão · rodada 1 (prov.)
-DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
- finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
- o de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e 
- horário ainda não divulgados
+SUMMARY:Vila Nova x Flamengo (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Vila
+  Nova\nHorário: a definir\nLocal: Goiânia (GO) (a confirmar) · Fora d
+ o Sudeste\nMando: Visitante\nDia: meio de semana\nEu vou?: Pouquíssimo
+ provável (5%)\nBrasileirão · rodada 1 · 27 ou 28/01 (qua/qui) · hor
+ ário e estádio a definir
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -86,7 +87,7 @@ DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Botafogo x Flamengo (prov.)
 DESCRIPTION:Carioca · data provisória/data-base\nAdversário: Botafogo
- \nHorário: a definir\nLocal: Nilton Santos (a confirmar) · RJ\nMando: 
+ \nHorário: a definir\nLocal: Nilton Santos (a confirmar) · RJ\nMando:
  Visitante\nDia: fim de semana\nEu vou?: Certo (100%)\nCarioca · 5ª rod
  ada · dia 30 ou 31/01 e horário a definir
 TRANSP:TRANSPARENT
@@ -96,11 +97,12 @@ UID:2027-02-03-bra@fla2027
 DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
-SUMMARY:Brasileirão · rodada 2 (prov.)
-DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
- finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
- o de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e 
- horário ainda não divulgados
+SUMMARY:Flamengo x Athletico-PR (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Athl
+ etico-PR\nHorário: a definir\nLocal: Rio de Janeiro (RJ) (a confirmar)
+ · RJ\nMando: Mandante\nDia: meio de semana\nEu vou?: Certo (100%)\nBras
+ ileirão · rodada 2 · 03 ou 04/02 (qua/qui) · horário e estádio a d
+ efinir
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -111,7 +113,7 @@ DTEND;VALUE=DATE:20270207
 SUMMARY:Flamengo x Fluminense (prov.)
 DESCRIPTION:Carioca · data provisória/data-base\nAdversário: Fluminens
  e\nHorário: a definir\nLocal: Maracanã (a confirmar) · RJ\nMando: Man
- dante\nDia: fim de semana\nEu vou?: Certo (100%)\nCarioca · 6ª rodada 
+ dante\nDia: fim de semana\nEu vou?: Certo (100%)\nCarioca · 6ª rodada
  · dia 6 ou 7/02 e horário a definir
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -120,11 +122,12 @@ UID:2027-02-10-bra@fla2027
 DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:Brasileirão · rodada 3 (prov.)
-DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
- finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
- o de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e 
- horário ainda não divulgados
+SUMMARY:Grêmio x Flamengo (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Grê
+ mio\nHorário: a definir\nLocal: Porto Alegre (RS) (a confirmar) · Fora
+  do Sudeste\nMando: Visitante\nDia: meio de semana\nEu vou?: Pouquíssim
+ o provável (5%)\nBrasileirão · rodada 3 · 10 ou 11/02 (qua/qui) · h
+ orário e estádio a definir
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -144,11 +147,12 @@ UID:2027-02-17-bra@fla2027
 DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
-SUMMARY:Brasileirão · rodada 4 (prov.)
-DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
- finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
- o de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e 
- horário ainda não divulgados · dia estimado a partir do PDF
+SUMMARY:Flamengo x Fortaleza (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Fort
+ aleza\nHorário: a definir\nLocal: Rio de Janeiro (RJ) (a confirmar) ·
+ RJ\nMando: Mandante\nDia: meio de semana\nEu vou?: Certo (100%)\nBrasile
+ irão · rodada 4 · 17 ou 18/02 (qua/qui) · horário e estádio a defi
+ nir
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -168,7 +172,7 @@ DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Copa do Brasil · 5ª fase\, ida (entrada do Flamengo) (prov.)
-DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a 
+DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a
  definir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: m
  eio de semana\nEu vou?: Local a definir\n1ª janela da CBF (clubes diret
  o na fase de grupos da Libertadores)\; adversário após sorteio
@@ -191,7 +195,7 @@ DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Copa do Brasil · 5ª fase\, volta (prov.)
-DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a 
+DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a
  definir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: m
  eio de semana\nEu vou?: Local a definir\nData-base da CBF
 TRANSP:TRANSPARENT
@@ -212,35 +216,38 @@ UID:2027-03-10-bra@fla2027
 DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
-SUMMARY:Brasileirão · rodada 5 (prov.)
-DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
- finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
- o de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e 
- horário ainda não divulgados · dia estimado a partir do PDF
+SUMMARY:Vasco x Flamengo (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Vasc
+ o\nHorário: a definir\nLocal: Rio de Janeiro (RJ) (a confirmar) · RJ\n
+ Mando: Visitante\nDia: meio de semana\nEu vou?: Certo (100%)\nBrasileir
+ ão · rodada 5 · 10 ou 11/03 (qua/qui) · horário e estádio a defini
+ r
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-03-14-bra@fla2027
+UID:2027-03-13-bra@fla2027
 DTSTAMP:20261213T120000Z
-DTSTART;VALUE=DATE:20270314
-DTEND;VALUE=DATE:20270315
-SUMMARY:Brasileirão · rodada 6 (prov.)
-DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
- finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
-  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
- orário ainda não divulgados
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Flamengo x Juventude (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Juve
+ ntude\nHorário: a definir\nLocal: Rio de Janeiro (RJ) (a confirmar) ·
+ RJ\nMando: Mandante\nDia: fim de semana\nEu vou?: Certo (100%)\nBrasilei
+ rão · rodada 6 · 13\, 14 ou 15/03 (sáb a seg) · horário e estádio
+  a definir
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-03-21-bra@fla2027
+UID:2027-03-20-bra@fla2027
 DTSTAMP:20261213T120000Z
-DTSTART;VALUE=DATE:20270321
-DTEND;VALUE=DATE:20270322
-SUMMARY:Brasileirão · rodada 7 (prov.)
-DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
- finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
-  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
- orário ainda não divulgados
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Palmeiras x Flamengo (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Palm
+ eiras\nHorário: a definir\nLocal: São Paulo (SP) (a confirmar) · Sude
+ ste (fora do RJ)\nMando: Visitante\nDia: fim de semana\nEu vou?: Muito p
+ rovável (80%)\nBrasileirão · rodada 7 · 20 ou 21/03 (sáb/dom) · ho
+ rário e estádio a definir
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -248,23 +255,25 @@ UID:2027-03-31-bra@fla2027
 DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
-SUMMARY:Brasileirão · rodada 8 (prov.)
-DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
- finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
- o de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e 
- horário ainda não divulgados · dia estimado a partir do PDF
+SUMMARY:Santos x Flamengo (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Sant
+ os\nHorário: a definir\nLocal: Santos (SP) (a confirmar) · Sudeste (fo
+ ra do RJ)\nMando: Visitante\nDia: meio de semana\nEu vou?: Possível (40
+ %)\nBrasileirão · rodada 8 · 31/03 ou 01/04 (qua/qui) · horário e e
+ stádio a definir
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-04-04-bra@fla2027
+UID:2027-04-03-bra@fla2027
 DTSTAMP:20261213T120000Z
-DTSTART;VALUE=DATE:20270404
-DTEND;VALUE=DATE:20270405
-SUMMARY:Brasileirão · rodada 9 (prov.)
-DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
- finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
-  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
- orário ainda não divulgados
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Flamengo x Cruzeiro (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Cruz
+ eiro\nHorário: a definir\nLocal: Rio de Janeiro (RJ) (a confirmar) · R
+ J\nMando: Mandante\nDia: fim de semana\nEu vou?: Certo (100%)\nBrasileir
+ ão · rodada 9 · 03\, 04 ou 05/04 (sáb a seg) · horário e estádio
+ a definir
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -280,15 +289,16 @@ DESCRIPTION:Libertadores · data provisória/data-base\nAdversário: a de
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-04-11-bra@fla2027
+UID:2027-04-10-bra@fla2027
 DTSTAMP:20261213T120000Z
-DTSTART;VALUE=DATE:20270411
-DTEND;VALUE=DATE:20270412
-SUMMARY:Brasileirão · rodada 10 (prov.)
-DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
- finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
-  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
- orário ainda não divulgados
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Fluminense x Flamengo (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Flum
+ inense\nHorário: a definir\nLocal: Rio de Janeiro (RJ) (a confirmar) ·
+  RJ\nMando: Visitante\nDia: fim de semana\nEu vou?: Certo (100%)\nBrasil
+ eirão · rodada 10 · 10\, 11 ou 12/04 (sáb a seg) · horário e está
+ dio a definir
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -304,27 +314,29 @@ DESCRIPTION:Libertadores · data provisória/data-base\nAdversário: a de
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-04-18-bra@fla2027
+UID:2027-04-17-bra@fla2027
 DTSTAMP:20261213T120000Z
-DTSTART;VALUE=DATE:20270418
-DTEND;VALUE=DATE:20270419
-SUMMARY:Brasileirão · rodada 11 (prov.)
-DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
- finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
-  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
- orário ainda não divulgados
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Flamengo x Vitória (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Vit
+ ória\nHorário: a definir\nLocal: Rio de Janeiro (RJ) (a confirmar) ·
+ RJ\nMando: Mandante\nDia: fim de semana\nEu vou?: Certo (100%)\nBrasilei
+ rão · rodada 11 · 17\, 18 ou 19/04 (sáb a seg) · horário e estádi
+ o a definir
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-04-25-bra@fla2027
+UID:2027-04-24-bra@fla2027
 DTSTAMP:20261213T120000Z
-DTSTART;VALUE=DATE:20270425
-DTEND;VALUE=DATE:20270426
-SUMMARY:Brasileirão · rodada 12 (prov.)
-DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
- finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
-  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
- orário ainda não divulgados
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Mirassol x Flamengo (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Mira
+ ssol\nHorário: a definir\nLocal: Mirassol (SP) (a confirmar) · Sudeste
+  (fora do RJ)\nMando: Visitante\nDia: fim de semana\nEu vou?: Muito prov
+ ável (80%)\nBrasileirão · rodada 12 · 24\, 25 ou 26/04 (sáb a seg)
+ · horário e estádio a definir
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -340,15 +352,16 @@ DESCRIPTION:Libertadores · data provisória/data-base\nAdversário: a de
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-05-02-bra@fla2027
+UID:2027-05-01-bra@fla2027
 DTSTAMP:20261213T120000Z
-DTSTART;VALUE=DATE:20270502
-DTEND;VALUE=DATE:20270503
-SUMMARY:Brasileirão · rodada 13 (prov.)
-DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
- finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
-  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
- orário ainda não divulgados
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Flamengo x Corinthians (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Cori
+ nthians\nHorário: a definir\nLocal: Rio de Janeiro (RJ) (a confirmar)
+ · RJ\nMando: Mandante\nDia: fim de semana\nEu vou?: Certo (100%)\nBrasi
+ leirão · rodada 13 · 01\, 02 ou 03/05 (sáb a seg) · horário e est
+ ádio a definir
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -364,15 +377,16 @@ DESCRIPTION:Libertadores · data provisória/data-base\nAdversário: a de
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-05-09-bra@fla2027
+UID:2027-05-08-bra@fla2027
 DTSTAMP:20261213T120000Z
-DTSTART;VALUE=DATE:20270509
-DTEND;VALUE=DATE:20270510
-SUMMARY:Brasileirão · rodada 14 (prov.)
-DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
- finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
-  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
- orário ainda não divulgados
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Bahia x Flamengo (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Bahi
+ a\nHorário: a definir\nLocal: Salvador (BA) (a confirmar) · Fora do Su
+ deste\nMando: Visitante\nDia: fim de semana\nEu vou?: Pouco provável (2
+ 5%)\nBrasileirão · rodada 14 · 08\, 09 ou 10/05 (sáb a seg) · horá
+ rio e estádio a definir
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -381,22 +395,23 @@ DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270513
 SUMMARY:Copa do Brasil · oitavas\, ida (est.) (se classificar)
-DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a 
+DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a
  definir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: m
- eio de semana\nEu vou?: Local a definir\n1ª janela (estádios cedidos 
+ eio de semana\nEu vou?: Local a definir\n1ª janela (estádios cedidos
  à Copa Feminina jogam aqui)\; se classificar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-05-16-bra@fla2027
+UID:2027-05-15-bra@fla2027
 DTSTAMP:20261213T120000Z
-DTSTART;VALUE=DATE:20270516
-DTEND;VALUE=DATE:20270517
-SUMMARY:Brasileirão · rodada 15 (prov.)
-DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
- finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
-  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
- orário ainda não divulgados
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Flamengo x Novorizontino (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Novo
+ rizontino\nHorário: a definir\nLocal: Rio de Janeiro (RJ) (a confirmar)
+  · RJ\nMando: Mandante\nDia: fim de semana\nEu vou?: Certo (100%)\nBras
+ ileirão · rodada 15 · 15\, 16 ou 17/05 (sáb a seg) · horário e est
+ ádio a definir
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -412,15 +427,16 @@ DESCRIPTION:Libertadores · data provisória/data-base\nAdversário: a de
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-05-23-bra@fla2027
+UID:2027-05-22-bra@fla2027
 DTSTAMP:20261213T120000Z
-DTSTART;VALUE=DATE:20270523
-DTEND;VALUE=DATE:20270524
-SUMMARY:Brasileirão · rodada 16 (prov.)
-DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
- finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
-  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
- orário ainda não divulgados
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Coritiba x Flamengo (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Cori
+ tiba\nHorário: a definir\nLocal: Curitiba (PR) (a confirmar) · Fora do
+  Sudeste\nMando: Visitante\nDia: fim de semana\nEu vou?: Pouco provável
+  (25%)\nBrasileirão · rodada 16 · 22\, 23 ou 24/05 (sáb a seg) · ho
+ rário e estádio a definir
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -435,15 +451,16 @@ DESCRIPTION:Libertadores · data provisória/data-base\nAdversário: a de
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-05-30-bra@fla2027
+UID:2027-05-29-bra@fla2027
 DTSTAMP:20261213T120000Z
-DTSTART;VALUE=DATE:20270530
-DTEND;VALUE=DATE:20270531
-SUMMARY:Brasileirão · rodada 17 (prov.)
-DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
- finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
-  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
- orário ainda não divulgados
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Flamengo x Red Bull Bragantino (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Red
+ Bull Bragantino\nHorário: a definir\nLocal: Rio de Janeiro (RJ) (a conf
+ irmar) · RJ\nMando: Mandante\nDia: fim de semana\nEu vou?: Certo (100%)
+ \nBrasileirão · rodada 17 · 29\, 30 ou 31/05 (sáb a seg) · horário
+  e estádio a definir
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -452,33 +469,35 @@ DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270603
 SUMMARY:Copa do Brasil · oitavas\, volta (est.) (se classificar)
-DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a 
+DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a
  definir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: m
  eio de semana\nEu vou?: Local a definir\n1ª janela\; se classificar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-06-06-bra@fla2027
+UID:2027-06-05-bra@fla2027
 DTSTAMP:20261213T120000Z
-DTSTART;VALUE=DATE:20270606
-DTEND;VALUE=DATE:20270607
-SUMMARY:Brasileirão · rodada 18 (prov.)
-DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
- finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
-  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
- orário ainda não divulgados
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Flamengo x São Paulo (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: São
+  Paulo\nHorário: a definir\nLocal: Rio de Janeiro (RJ) (a confirmar) ·
+  RJ\nMando: Mandante\nDia: fim de semana\nEu vou?: Certo (100%)\nBrasile
+ irão · rodada 18 · 05 ou 06/06 (sáb/dom) · horário e estádio a de
+ finir
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-06-17-bra@fla2027
+UID:2027-06-16-bra@fla2027
 DTSTAMP:20261213T120000Z
-DTSTART;VALUE=DATE:20270617
-DTEND;VALUE=DATE:20270618
-SUMMARY:Brasileirão · rodada 19 (prov.)
-DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
- finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
- o de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e 
- horário ainda não divulgados
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Atlético-MG x Flamengo (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Atl
+ ético-MG\nHorário: a definir\nLocal: Belo Horizonte (MG) (a confirmar)
+  · Sudeste (fora do RJ)\nMando: Visitante\nDia: meio de semana\nEu vou?
+ : Possível (40%)\nBrasileirão · rodada 19 · 16 ou 17/06 (qua/qui) ·
+  horário e estádio a definir
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -487,7 +506,7 @@ DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270620
 DTEND;VALUE=DATE:20270621
 SUMMARY:Copa do Brasil · oitavas\, ida (2ª janela) (prov.)
-DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a 
+DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a
  definir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: f
  im de semana\nEu vou?: Local a definir\nAlternativa se o estádio não f
  or cedido
@@ -499,34 +518,36 @@ DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270623
 DTEND;VALUE=DATE:20270624
 SUMMARY:Copa do Brasil · oitavas\, volta (2ª janela) (prov.)
-DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a 
+DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a
  definir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: m
- eio de semana\nEu vou?: Local a definir\nAlternativa se o estádio não 
+ eio de semana\nEu vou?: Local a definir\nAlternativa se o estádio não
  for cedido
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-06-23-bra@fla2027
+UID:2027-07-28-bra@fla2027
 DTSTAMP:20261213T120000Z
-DTSTART;VALUE=DATE:20270623
-DTEND;VALUE=DATE:20270624
-SUMMARY:Brasileirão · rodada 20 (prov.)
-DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
- finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
- o de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e 
- horário ainda não divulgados · dia estimado a partir do PDF
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:Flamengo x Vila Nova (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Vila
+  Nova\nHorário: a definir\nLocal: Rio de Janeiro (RJ) (a confirmar) ·
+ RJ\nMando: Mandante\nDia: meio de semana\nEu vou?: Certo (100%)\nBrasile
+ irão · rodada 20 · 28 ou 29/07 (qua/qui) · horário e estádio a def
+ inir
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-08-01-bra@fla2027
+UID:2027-07-31-bra@fla2027
 DTSTAMP:20261213T120000Z
-DTSTART;VALUE=DATE:20270801
-DTEND;VALUE=DATE:20270802
-SUMMARY:Brasileirão · rodada 21 (prov.)
-DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
- finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
-  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
- orário ainda não divulgados
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Athletico-PR x Flamengo (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Athl
+ etico-PR\nHorário: a definir\nLocal: Curitiba (PR) (a confirmar) · For
+ a do Sudeste\nMando: Visitante\nDia: fim de semana\nEu vou?: Pouco prov
+ ável (25%)\nBrasileirão · rodada 21 · 31/07\, 01 ou 02/08 (sáb a se
+ g) · horário e estádio a definir
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -534,23 +555,25 @@ UID:2027-08-04-bra@fla2027
 DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270804
 DTEND;VALUE=DATE:20270805
-SUMMARY:Brasileirão · rodada 22 (prov.)
-DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
- finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
- o de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e 
- horário ainda não divulgados
+SUMMARY:Flamengo x Grêmio (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Grê
+ mio\nHorário: a definir\nLocal: Rio de Janeiro (RJ) (a confirmar) · RJ
+ \nMando: Mandante\nDia: meio de semana\nEu vou?: Certo (100%)\nBrasileir
+ ão · rodada 22 · 04 ou 05/08 (qua/qui) · horário e estádio a defin
+ ir
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-08-08-bra@fla2027
+UID:2027-08-07-bra@fla2027
 DTSTAMP:20261213T120000Z
-DTSTART;VALUE=DATE:20270808
-DTEND;VALUE=DATE:20270809
-SUMMARY:Brasileirão · rodada 23 (prov.)
-DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
- finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
-  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
- orário ainda não divulgados
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Fortaleza x Flamengo (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Fort
+ aleza\nHorário: a definir\nLocal: Fortaleza (CE) (a confirmar) · Fora
+ do Sudeste\nMando: Visitante\nDia: fim de semana\nEu vou?: Pouco prováv
+ el (25%)\nBrasileirão · rodada 23 · 07\, 08 ou 09/08 (sáb a seg) ·
+ horário e estádio a definir
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -565,15 +588,16 @@ DESCRIPTION:Libertadores · data provisória/data-base\nAdversário: a de
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-08-15-bra@fla2027
+UID:2027-08-14-bra@fla2027
 DTSTAMP:20261213T120000Z
-DTSTART;VALUE=DATE:20270815
-DTEND;VALUE=DATE:20270816
-SUMMARY:Brasileirão · rodada 24 (prov.)
-DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
- finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
-  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
- orário ainda não divulgados
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Flamengo x Vasco (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Vasc
+ o\nHorário: a definir\nLocal: Rio de Janeiro (RJ) (a confirmar) · RJ\n
+ Mando: Mandante\nDia: fim de semana\nEu vou?: Certo (100%)\nBrasileirão
+  · rodada 24 · 14\, 15 ou 16/08 (sáb a seg) · horário e estádio a
+ definir
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -593,7 +617,7 @@ DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270822
 DTEND;VALUE=DATE:20270823
 SUMMARY:Copa do Brasil · quartas\, ida (prov.)
-DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a 
+DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a
  definir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: f
  im de semana\nEu vou?: Local a definir\nSe classificar
 TRANSP:TRANSPARENT
@@ -603,11 +627,12 @@ UID:2027-08-25-bra@fla2027
 DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270826
-SUMMARY:Brasileirão · rodada 25 (prov.)
-DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
- finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
- o de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e 
- horário ainda não divulgados
+SUMMARY:Juventude x Flamengo (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Juve
+ ntude\nHorário: a definir\nLocal: Caxias do Sul (RS) (a confirmar) · F
+ ora do Sudeste\nMando: Visitante\nDia: meio de semana\nEu vou?: Pouquís
+ simo provável (5%)\nBrasileirão · rodada 25 · 25 ou 26/08 (qua/qui)
+ · horário e estádio a definir
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -616,7 +641,7 @@ DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270829
 DTEND;VALUE=DATE:20270830
 SUMMARY:Copa do Brasil · quartas\, volta (prov.)
-DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a 
+DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a
  definir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: f
  im de semana\nEu vou?: Local a definir\nSe classificar
 TRANSP:TRANSPARENT
@@ -626,23 +651,25 @@ UID:2027-09-01-bra@fla2027
 DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
-SUMMARY:Brasileirão · rodada 26 (prov.)
-DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
- finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
- o de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e 
- horário ainda não divulgados
+SUMMARY:Flamengo x Palmeiras (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Palm
+ eiras\nHorário: a definir\nLocal: Rio de Janeiro (RJ) (a confirmar) ·
+ RJ\nMando: Mandante\nDia: meio de semana\nEu vou?: Certo (100%)\nBrasile
+ irão · rodada 26 · 01 ou 02/09 (qua/qui) · horário e estádio a def
+ inir
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-09-05-bra@fla2027
+UID:2027-09-04-bra@fla2027
 DTSTAMP:20261213T120000Z
-DTSTART;VALUE=DATE:20270905
-DTEND;VALUE=DATE:20270906
-SUMMARY:Brasileirão · rodada 27 (prov.)
-DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
- finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
-  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
- orário ainda não divulgados
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:Flamengo x Santos (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Sant
+ os\nHorário: a definir\nLocal: Rio de Janeiro (RJ) (a confirmar) · RJ
+ \nMando: Mandante\nDia: fim de semana\nEu vou?: Certo (100%)\nBrasileir
+ ão · rodada 27 · 04\, 05 ou 06/09 (sáb a seg) · horário e estádio
+  a definir
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -657,15 +684,16 @@ DESCRIPTION:Libertadores · data provisória/data-base\nAdversário: a de
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-09-12-bra@fla2027
+UID:2027-09-11-bra@fla2027
 DTSTAMP:20261213T120000Z
-DTSTART;VALUE=DATE:20270912
-DTEND;VALUE=DATE:20270913
-SUMMARY:Brasileirão · rodada 28 (prov.)
-DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
- finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
-  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
- orário ainda não divulgados
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Cruzeiro x Flamengo (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Cruz
+ eiro\nHorário: a definir\nLocal: Belo Horizonte (MG) (a confirmar) · S
+ udeste (fora do RJ)\nMando: Visitante\nDia: fim de semana\nEu vou?: Muit
+ o provável (80%)\nBrasileirão · rodada 28 · 11\, 12 ou 13/09 (sáb a
+  seg) · horário e estádio a definir
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -680,39 +708,42 @@ DESCRIPTION:Libertadores · data provisória/data-base\nAdversário: a de
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-09-19-bra@fla2027
+UID:2027-09-18-bra@fla2027
 DTSTAMP:20261213T120000Z
-DTSTART;VALUE=DATE:20270919
-DTEND;VALUE=DATE:20270920
-SUMMARY:Brasileirão · rodada 29 (prov.)
-DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
- finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
-  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
- orário ainda não divulgados
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:Flamengo x Fluminense (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Flum
+ inense\nHorário: a definir\nLocal: Rio de Janeiro (RJ) (a confirmar) ·
+  RJ\nMando: Mandante\nDia: fim de semana\nEu vou?: Certo (100%)\nBrasile
+ irão · rodada 29 · 18 ou 19/09 (sáb/dom) · horário e estádio a de
+ finir
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-10-07-bra@fla2027
+UID:2027-10-06-bra@fla2027
 DTSTAMP:20261213T120000Z
-DTSTART;VALUE=DATE:20271007
-DTEND;VALUE=DATE:20271008
-SUMMARY:Brasileirão · rodada 30 (prov.)
-DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
- finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
- o de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e 
- horário ainda não divulgados
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:Vitória x Flamengo (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Vit
+ ória\nHorário: a definir\nLocal: Salvador (BA) (a confirmar) · Fora d
+ o Sudeste\nMando: Visitante\nDia: meio de semana\nEu vou?: Pouquíssimo
+ provável (5%)\nBrasileirão · rodada 30 · 06 ou 07/10 (qua/qui) · ho
+ rário e estádio a definir
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-10-10-bra@fla2027
+UID:2027-10-09-bra@fla2027
 DTSTAMP:20261213T120000Z
-DTSTART;VALUE=DATE:20271010
-DTEND;VALUE=DATE:20271011
-SUMMARY:Brasileirão · rodada 31 (prov.)
-DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
- finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
-  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
- orário ainda não divulgados
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:Flamengo x Mirassol (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Mira
+ ssol\nHorário: a definir\nLocal: Rio de Janeiro (RJ) (a confirmar) · R
+ J\nMando: Mandante\nDia: fim de semana\nEu vou?: Certo (100%)\nBrasileir
+ ão · rodada 31 · 09\, 10 ou 11/10 (sáb a seg) · horário e estádio
+  a definir
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -727,15 +758,16 @@ DESCRIPTION:Libertadores · data provisória/data-base\nAdversário: a de
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-10-17-bra@fla2027
+UID:2027-10-16-bra@fla2027
 DTSTAMP:20261213T120000Z
-DTSTART;VALUE=DATE:20271017
-DTEND;VALUE=DATE:20271018
-SUMMARY:Brasileirão · rodada 32 (prov.)
-DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
- finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
-  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
- orário ainda não divulgados
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:Corinthians x Flamengo (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Cori
+ nthians\nHorário: a definir\nLocal: São Paulo (SP) (a confirmar) · Su
+ deste (fora do RJ)\nMando: Visitante\nDia: fim de semana\nEu vou?: Muito
+  provável (80%)\nBrasileirão · rodada 32 · 16\, 17 ou 18/10 (sáb a
+ seg) · horário e estádio a definir
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -750,15 +782,16 @@ DESCRIPTION:Libertadores · data provisória/data-base\nAdversário: a de
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-10-24-bra@fla2027
+UID:2027-10-23-bra@fla2027
 DTSTAMP:20261213T120000Z
-DTSTART;VALUE=DATE:20271024
-DTEND;VALUE=DATE:20271025
-SUMMARY:Brasileirão · rodada 33 (prov.)
-DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
- finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
-  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
- orário ainda não divulgados
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:Flamengo x Bahia (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Bahi
+ a\nHorário: a definir\nLocal: Rio de Janeiro (RJ) (a confirmar) · RJ\n
+ Mando: Mandante\nDia: fim de semana\nEu vou?: Certo (100%)\nBrasileirão
+  · rodada 33 · 23\, 24 ou 25/10 (sáb a seg) · horário e estádio a
+ definir
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -766,11 +799,12 @@ UID:2027-10-27-bra@fla2027
 DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20271027
 DTEND;VALUE=DATE:20271028
-SUMMARY:Brasileirão · rodada 34 (prov.)
-DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
- finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
- o de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e 
- horário ainda não divulgados
+SUMMARY:Novorizontino x Flamengo (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Novo
+ rizontino\nHorário: a definir\nLocal: Novo Horizonte (SP) (a confirmar)
+  · Sudeste (fora do RJ)\nMando: Visitante\nDia: meio de semana\nEu vou?
+ : Possível (40%)\nBrasileirão · rodada 34 · 27 ou 28/10 (qua/qui) ·
+  horário e estádio a definir
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -779,7 +813,7 @@ DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20271031
 DTEND;VALUE=DATE:20271101
 SUMMARY:Copa do Brasil · semifinal\, ida (prov.)
-DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a 
+DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a
  definir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: f
  im de semana\nEu vou?: Local a definir\nSe classificar
 TRANSP:TRANSPARENT
@@ -789,11 +823,12 @@ UID:2027-11-03-bra@fla2027
 DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20271103
 DTEND;VALUE=DATE:20271104
-SUMMARY:Brasileirão · rodada 35 (prov.)
-DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
- finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
- o de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e 
- horário ainda não divulgados
+SUMMARY:Flamengo x Coritiba (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Cori
+ tiba\nHorário: a definir\nLocal: Rio de Janeiro (RJ) (a confirmar) · R
+ J\nMando: Mandante\nDia: meio de semana\nEu vou?: Certo (100%)\nBrasilei
+ rão · rodada 35 · 03 ou 04/11 (qua/qui) · horário e estádio a defi
+ nir
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -802,21 +837,22 @@ DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20271107
 DTEND;VALUE=DATE:20271108
 SUMMARY:Copa do Brasil · semifinal\, volta (prov.)
-DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a 
+DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a
  definir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: f
  im de semana\nEu vou?: Local a definir\nSe classificar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-11-21-bra@fla2027
+UID:2027-11-20-bra@fla2027
 DTSTAMP:20261213T120000Z
-DTSTART;VALUE=DATE:20271121
-DTEND;VALUE=DATE:20271122
-SUMMARY:Brasileirão · rodada 36 (prov.)
-DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
- finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
-  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
- orário ainda não divulgados
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+SUMMARY:Red Bull Bragantino x Flamengo (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Red
+ Bull Bragantino\nHorário: a definir\nLocal: Bragança Paulista (SP) (a
+ confirmar) · Sudeste (fora do RJ)\nMando: Visitante\nDia: fim de semana
+ \nEu vou?: Muito provável (80%)\nBrasileirão · rodada 36 · 20\, 21 o
+ u 22/11 (sáb a seg) · horário e estádio a definir
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -831,15 +867,16 @@ DESCRIPTION:Libertadores · data provisória/data-base\nAdversário: a de
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-11-28-bra@fla2027
+UID:2027-11-27-bra@fla2027
 DTSTAMP:20261213T120000Z
-DTSTART;VALUE=DATE:20271128
-DTEND;VALUE=DATE:20271129
-SUMMARY:Brasileirão · rodada 37 (prov.)
-DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
- finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
-  de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e h
- orário ainda não divulgados
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
+SUMMARY:São Paulo x Flamengo (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: São
+  Paulo\nHorário: a definir\nLocal: São Paulo (SP) (a confirmar) · Sud
+ este (fora do RJ)\nMando: Visitante\nDia: fim de semana\nEu vou?: Muito
+ provável (80%)\nBrasileirão · rodada 37 · 27 ou 28/11 (sáb/dom) ·
+ horário e estádio a definir
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -847,11 +884,11 @@ UID:2027-12-01-bra@fla2027
 DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20271201
 DTEND;VALUE=DATE:20271202
-SUMMARY:Brasileirão · rodada 38 (final) (prov.)
-DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: a de
- finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
- o de semana\nEu vou?: Local a definir\nData-base da CBF\; adversário e 
- horário ainda não divulgados
+SUMMARY:Flamengo x Atlético-MG (prov.)
+DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Atl
+ ético-MG\nHorário: a definir\nLocal: Rio de Janeiro (RJ) (a confirmar)
+  · RJ\nMando: Mandante\nDia: meio de semana\nEu vou?: Certo (100%)\nBra
+ sileirão · rodada 38 · 01/12 (qua) · horário e estádio a definir
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -860,7 +897,7 @@ DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20271205
 DTEND;VALUE=DATE:20271206
 SUMMARY:Final da Copa do Brasil (se classificar)
-DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a 
+DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a
  definir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: f
  im de semana\nEu vou?: Local a definir\nJogo único · se classificar
 TRANSP:TRANSPARENT
