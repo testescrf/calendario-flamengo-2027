@@ -18,7 +18,8 @@ DESCRIPTION:Carioca · data provisória/data-base\nAdversário: Boavista
   Fora do Sudeste\nMando: Mandante\nDia: meio de semana\nEu vou?: Pouquí
  ssimo provável (5%)\nCarioca · 1ª rodada · jogo em Belém (PA)\, man
  do vendido · aguarda confirmação da FERJ · horário a definir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-17-car@fla2027
@@ -31,7 +32,8 @@ DESCRIPTION:Carioca · data provisória/data-base\nAdversário: Portugues
  rmar) · Fora do Sudeste\nMando: Visitante\nDia: fim de semana\nEu vou?:
   Pouquíssimo provável (5%)\nCarioca · 2ª rodada · jogo em Manaus (A
  M) · aguarda confirmação da FERJ · horário a definir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-20-car@fla2027
@@ -44,7 +46,8 @@ DESCRIPTION:Carioca · data provisória/data-base\nAdversário: Americano
  ar) · Sudeste (fora do RJ)\nMando: Visitante\nDia: meio de semana\nEu v
  ou?: Pouquíssimo provável (5%)\nCarioca · 3ª rodada · jogo em Caria
  cica (ES) · aguarda confirmação da FERJ · horário a definir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-23-car@fla2027
@@ -56,7 +59,8 @@ DESCRIPTION:Carioca · data provisória/data-base\nAdversário: Madureira
  \nHorário: a definir\nLocal: Maracanã (a confirmar) · RJ\nMando: Mand
  ante\nDia: fim de semana\nEu vou?: Certo (100%)\nCarioca · 4ª rodada
  · data a definir pela FERJ (janela 23–24/01\; Supercopa em 24/01)
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-24-sup@fla2027
@@ -67,7 +71,8 @@ SUMMARY:Supercopa Rei: Flamengo x Palmeiras
 DESCRIPTION:Supercopa do Brasil\nAdversário: Palmeiras\nHorário: a defi
  nir\nLocal: a definir\nMando: Campo neutro\nDia: fim de semana\nEu vou?:
   Local a definir\nJogo único · local a definir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-27-bra@fla2027
@@ -80,7 +85,8 @@ DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Vila
  o Sudeste\nMando: Visitante\nDia: meio de semana\nEu vou?: Pouquíssimo
  provável (5%)\nBrasileirão · rodada 1 · 27 ou 28/01 (qua/qui) · hor
  ário e estádio a definir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-30-car@fla2027
@@ -92,7 +98,8 @@ DESCRIPTION:Carioca · data provisória/data-base\nAdversário: Botafogo
  \nHorário: a definir\nLocal: Nilton Santos (a confirmar) · RJ\nMando:
  Visitante\nDia: fim de semana\nEu vou?: Certo (100%)\nCarioca · 5ª rod
  ada · dia 30 ou 31/01 e horário a definir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-03-bra@fla2027
@@ -105,7 +112,8 @@ DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Athl
  · RJ\nMando: Mandante\nDia: meio de semana\nEu vou?: Certo (100%)\nBras
  ileirão · rodada 2 · 03 ou 04/02 (qua/qui) · horário e estádio a d
  efinir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-06-car@fla2027
@@ -117,7 +125,8 @@ DESCRIPTION:Carioca · data provisória/data-base\nAdversário: Fluminens
  e\nHorário: a definir\nLocal: Maracanã (a confirmar) · RJ\nMando: Man
  dante\nDia: fim de semana\nEu vou?: Certo (100%)\nCarioca · 6ª rodada
  · dia 6 ou 7/02 e horário a definir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-10-bra@fla2027
@@ -130,7 +139,8 @@ DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Grê
   do Sudeste\nMando: Visitante\nDia: meio de semana\nEu vou?: Pouquíssim
  o provável (5%)\nBrasileirão · rodada 3 · 10 ou 11/02 (qua/qui) · h
  orário e estádio a definir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-13-car@fla2027
@@ -142,7 +152,8 @@ DESCRIPTION:Carioca · data provisória/data-base\nAdversário: a definir
  \nHorário: a definir\nLocal: RJ\nMando: a definir\nDia: fim de semana\n
  Eu vou?: Certo (100%)\n13–14/02 · se classificar · adversário e est
  ádio após a Taça Guanabara
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-17-bra@fla2027
@@ -155,7 +166,8 @@ DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Fort
  RJ\nMando: Mandante\nDia: meio de semana\nEu vou?: Certo (100%)\nBrasile
  irão · rodada 4 · 17 ou 18/02 (qua/qui) · horário e estádio a defi
  nir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-20-car@fla2027
@@ -166,7 +178,8 @@ SUMMARY:Carioca · semifinal\, ida (se classificar)
 DESCRIPTION:Carioca · data provisória/data-base\nAdversário: a definir
  \nHorário: a definir\nLocal: RJ\nMando: a definir\nDia: fim de semana\n
  Eu vou?: Certo (100%)\n20–21/02 · se classificar
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-24-cdb@fla2027
@@ -178,7 +191,8 @@ DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a
  definir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: m
  eio de semana\nEu vou?: Local a definir\n1ª janela da CBF (clubes diret
  o na fase de grupos da Libertadores)\; adversário após sorteio
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-27-car@fla2027
@@ -189,7 +203,8 @@ SUMMARY:Carioca · semifinal\, volta (se classificar)
 DESCRIPTION:Carioca · data provisória/data-base\nAdversário: a definir
  \nHorário: a definir\nLocal: RJ\nMando: a definir\nDia: fim de semana\n
  Eu vou?: Certo (100%)\n27–28/02 · se classificar
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-03-cdb@fla2027
@@ -200,7 +215,8 @@ SUMMARY:Copa do Brasil · 5ª fase\, volta (prov.)
 DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a
  definir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: m
  eio de semana\nEu vou?: Local a definir\nData-base da CBF
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-06-car@fla2027
@@ -211,7 +227,8 @@ SUMMARY:Carioca · final (jogo único) (se classificar)
 DESCRIPTION:Carioca · data provisória/data-base\nAdversário: a definir
  \nHorário: a definir\nLocal: RJ\nMando: a definir\nDia: fim de semana\n
  Eu vou?: Certo (100%)\n06–07/03 · se classificar
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-10-bra@fla2027
@@ -224,7 +241,8 @@ DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Vasc
  Mando: Visitante\nDia: meio de semana\nEu vou?: Certo (100%)\nBrasileir
  ão · rodada 5 · 10 ou 11/03 (qua/qui) · horário e estádio a defini
  r
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-13-bra@fla2027
@@ -237,7 +255,8 @@ DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Juve
  RJ\nMando: Mandante\nDia: fim de semana\nEu vou?: Certo (100%)\nBrasilei
  rão · rodada 6 · 13\, 14 ou 15/03 (sáb a seg) · horário e estádio
   a definir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-20-bra@fla2027
@@ -250,7 +269,8 @@ DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Palm
  ste (fora do RJ)\nMando: Visitante\nDia: fim de semana\nEu vou?: Muito p
  rovável (80%)\nBrasileirão · rodada 7 · 20 ou 21/03 (sáb/dom) · ho
  rário e estádio a definir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-31-bra@fla2027
@@ -263,7 +283,8 @@ DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Sant
  ra do RJ)\nMando: Visitante\nDia: meio de semana\nEu vou?: Possível (40
  %)\nBrasileirão · rodada 8 · 31/03 ou 01/04 (qua/qui) · horário e e
  stádio a definir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-03-bra@fla2027
@@ -276,7 +297,8 @@ DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Cruz
  J\nMando: Mandante\nDia: fim de semana\nEu vou?: Certo (100%)\nBrasileir
  ão · rodada 9 · 03\, 04 ou 05/04 (sáb a seg) · horário e estádio
  a definir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-07-lib@fla2027
@@ -288,7 +310,8 @@ DESCRIPTION:Libertadores · data provisória/data-base\nAdversário: a de
  finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
  o de semana\nEu vou?: Local a definir\nData-base da CBF/Conmebol\; adver
  sário após o sorteio
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-10-bra@fla2027
@@ -301,7 +324,8 @@ DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Flum
   RJ\nMando: Visitante\nDia: fim de semana\nEu vou?: Certo (100%)\nBrasil
  eirão · rodada 10 · 10\, 11 ou 12/04 (sáb a seg) · horário e está
  dio a definir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-14-lib@fla2027
@@ -313,7 +337,8 @@ DESCRIPTION:Libertadores · data provisória/data-base\nAdversário: a de
  finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
  o de semana\nEu vou?: Local a definir\nData-base\; adversário após o s
  orteio
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-17-bra@fla2027
@@ -326,7 +351,8 @@ DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Vit
  RJ\nMando: Mandante\nDia: fim de semana\nEu vou?: Certo (100%)\nBrasilei
  rão · rodada 11 · 17\, 18 ou 19/04 (sáb a seg) · horário e estádi
  o a definir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-24-bra@fla2027
@@ -339,7 +365,8 @@ DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Mira
   (fora do RJ)\nMando: Visitante\nDia: fim de semana\nEu vou?: Muito prov
  ável (80%)\nBrasileirão · rodada 12 · 24\, 25 ou 26/04 (sáb a seg)
  · horário e estádio a definir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-28-lib@fla2027
@@ -351,7 +378,8 @@ DESCRIPTION:Libertadores · data provisória/data-base\nAdversário: a de
  finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
  o de semana\nEu vou?: Local a definir\nData-base\; adversário após o s
  orteio
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-01-bra@fla2027
@@ -364,7 +392,8 @@ DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Cori
  · RJ\nMando: Mandante\nDia: fim de semana\nEu vou?: Certo (100%)\nBrasi
  leirão · rodada 13 · 01\, 02 ou 03/05 (sáb a seg) · horário e est
  ádio a definir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-05-lib@fla2027
@@ -376,7 +405,8 @@ DESCRIPTION:Libertadores · data provisória/data-base\nAdversário: a de
  finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
  o de semana\nEu vou?: Local a definir\nData-base\; adversário após o s
  orteio
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-08-bra@fla2027
@@ -389,7 +419,8 @@ DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Bahi
  deste\nMando: Visitante\nDia: fim de semana\nEu vou?: Pouco provável (2
  5%)\nBrasileirão · rodada 14 · 08\, 09 ou 10/05 (sáb a seg) · horá
  rio e estádio a definir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-12-cdb@fla2027
@@ -401,7 +432,8 @@ DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a
  definir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: m
  eio de semana\nEu vou?: Local a definir\n1ª janela (estádios cedidos
  à Copa Feminina jogam aqui)\; se classificar
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-15-bra@fla2027
@@ -414,7 +446,8 @@ DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Novo
   · RJ\nMando: Mandante\nDia: fim de semana\nEu vou?: Certo (100%)\nBras
  ileirão · rodada 15 · 15\, 16 ou 17/05 (sáb a seg) · horário e est
  ádio a definir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-19-lib@fla2027
@@ -426,7 +459,8 @@ DESCRIPTION:Libertadores · data provisória/data-base\nAdversário: a de
  finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
  o de semana\nEu vou?: Local a definir\nData-base\; adversário após o s
  orteio
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-22-bra@fla2027
@@ -439,7 +473,8 @@ DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Cori
   Sudeste\nMando: Visitante\nDia: fim de semana\nEu vou?: Pouco provável
   (25%)\nBrasileirão · rodada 16 · 22\, 23 ou 24/05 (sáb a seg) · ho
  rário e estádio a definir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-26-lib@fla2027
@@ -450,7 +485,8 @@ SUMMARY:Libertadores · fase de grupos\, rodada 6 (prov.)
 DESCRIPTION:Libertadores · data provisória/data-base\nAdversário: a de
  finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
  o de semana\nEu vou?: Local a definir\nÚltima rodada · data-base
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-29-bra@fla2027
@@ -463,7 +499,8 @@ DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Red
  irmar) · RJ\nMando: Mandante\nDia: fim de semana\nEu vou?: Certo (100%)
  \nBrasileirão · rodada 17 · 29\, 30 ou 31/05 (sáb a seg) · horário
   e estádio a definir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-02-cdb@fla2027
@@ -474,7 +511,8 @@ SUMMARY:Copa do Brasil · oitavas\, volta (est.) (se classificar)
 DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a
  definir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: m
  eio de semana\nEu vou?: Local a definir\n1ª janela\; se classificar
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-05-bra@fla2027
@@ -487,7 +525,8 @@ DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: São
   RJ\nMando: Mandante\nDia: fim de semana\nEu vou?: Certo (100%)\nBrasile
  irão · rodada 18 · 05 ou 06/06 (sáb/dom) · horário e estádio a de
  finir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-16-bra@fla2027
@@ -500,7 +539,8 @@ DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Atl
   · Sudeste (fora do RJ)\nMando: Visitante\nDia: meio de semana\nEu vou?
  : Possível (40%)\nBrasileirão · rodada 19 · 16 ou 17/06 (qua/qui) ·
   horário e estádio a definir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-20-cdb@fla2027
@@ -512,7 +552,8 @@ DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a
  definir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: f
  im de semana\nEu vou?: Local a definir\nAlternativa se o estádio não f
  or cedido
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-23-cdb@fla2027
@@ -524,7 +565,8 @@ DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a
  definir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: m
  eio de semana\nEu vou?: Local a definir\nAlternativa se o estádio não
  for cedido
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-28-bra@fla2027
@@ -537,7 +579,8 @@ DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Vila
  RJ\nMando: Mandante\nDia: meio de semana\nEu vou?: Certo (100%)\nBrasile
  irão · rodada 20 · 28 ou 29/07 (qua/qui) · horário e estádio a def
  inir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-31-bra@fla2027
@@ -550,7 +593,8 @@ DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Athl
  a do Sudeste\nMando: Visitante\nDia: fim de semana\nEu vou?: Pouco prov
  ável (25%)\nBrasileirão · rodada 21 · 31/07\, 01 ou 02/08 (sáb a se
  g) · horário e estádio a definir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-04-bra@fla2027
@@ -563,7 +607,8 @@ DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Grê
  \nMando: Mandante\nDia: meio de semana\nEu vou?: Certo (100%)\nBrasileir
  ão · rodada 22 · 04 ou 05/08 (qua/qui) · horário e estádio a defin
  ir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-07-bra@fla2027
@@ -576,7 +621,8 @@ DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Fort
  do Sudeste\nMando: Visitante\nDia: fim de semana\nEu vou?: Pouco prováv
  el (25%)\nBrasileirão · rodada 23 · 07\, 08 ou 09/08 (sáb a seg) ·
  horário e estádio a definir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-11-lib@fla2027
@@ -587,7 +633,8 @@ SUMMARY:Libertadores · oitavas de final (ida) (prov.)
 DESCRIPTION:Libertadores · data provisória/data-base\nAdversário: a de
  finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
  o de semana\nEu vou?: Local a definir\nSe classificar
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-14-bra@fla2027
@@ -600,7 +647,8 @@ DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Vasc
  Mando: Mandante\nDia: fim de semana\nEu vou?: Certo (100%)\nBrasileirão
   · rodada 24 · 14\, 15 ou 16/08 (sáb a seg) · horário e estádio a
  definir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-18-lib@fla2027
@@ -611,7 +659,8 @@ SUMMARY:Libertadores · oitavas de final (volta) (prov.)
 DESCRIPTION:Libertadores · data provisória/data-base\nAdversário: a de
  finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
  o de semana\nEu vou?: Local a definir\nSe classificar
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-22-cdb@fla2027
@@ -622,7 +671,8 @@ SUMMARY:Copa do Brasil · quartas\, ida (prov.)
 DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a
  definir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: f
  im de semana\nEu vou?: Local a definir\nSe classificar
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-25-bra@fla2027
@@ -635,7 +685,8 @@ DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Juve
  ora do Sudeste\nMando: Visitante\nDia: meio de semana\nEu vou?: Pouquís
  simo provável (5%)\nBrasileirão · rodada 25 · 25 ou 26/08 (qua/qui)
  · horário e estádio a definir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-29-cdb@fla2027
@@ -646,7 +697,8 @@ SUMMARY:Copa do Brasil · quartas\, volta (prov.)
 DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a
  definir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: f
  im de semana\nEu vou?: Local a definir\nSe classificar
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-01-bra@fla2027
@@ -659,7 +711,8 @@ DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Palm
  RJ\nMando: Mandante\nDia: meio de semana\nEu vou?: Certo (100%)\nBrasile
  irão · rodada 26 · 01 ou 02/09 (qua/qui) · horário e estádio a def
  inir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-04-bra@fla2027
@@ -672,7 +725,8 @@ DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Sant
  \nMando: Mandante\nDia: fim de semana\nEu vou?: Certo (100%)\nBrasileir
  ão · rodada 27 · 04\, 05 ou 06/09 (sáb a seg) · horário e estádio
   a definir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-08-lib@fla2027
@@ -683,7 +737,8 @@ SUMMARY:Libertadores · quartas de final (ida) (prov.)
 DESCRIPTION:Libertadores · data provisória/data-base\nAdversário: a de
  finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
  o de semana\nEu vou?: Local a definir\nSe classificar
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-11-bra@fla2027
@@ -696,7 +751,8 @@ DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Cruz
  udeste (fora do RJ)\nMando: Visitante\nDia: fim de semana\nEu vou?: Muit
  o provável (80%)\nBrasileirão · rodada 28 · 11\, 12 ou 13/09 (sáb a
   seg) · horário e estádio a definir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-15-lib@fla2027
@@ -707,7 +763,8 @@ SUMMARY:Libertadores · quartas de final (volta) (prov.)
 DESCRIPTION:Libertadores · data provisória/data-base\nAdversário: a de
  finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
  o de semana\nEu vou?: Local a definir\nSe classificar
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-18-bra@fla2027
@@ -720,7 +777,8 @@ DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Flum
   RJ\nMando: Mandante\nDia: fim de semana\nEu vou?: Certo (100%)\nBrasile
  irão · rodada 29 · 18 ou 19/09 (sáb/dom) · horário e estádio a de
  finir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-06-bra@fla2027
@@ -733,7 +791,8 @@ DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Vit
  o Sudeste\nMando: Visitante\nDia: meio de semana\nEu vou?: Pouquíssimo
  provável (5%)\nBrasileirão · rodada 30 · 06 ou 07/10 (qua/qui) · ho
  rário e estádio a definir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-09-bra@fla2027
@@ -746,7 +805,8 @@ DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Mira
  J\nMando: Mandante\nDia: fim de semana\nEu vou?: Certo (100%)\nBrasileir
  ão · rodada 31 · 09\, 10 ou 11/10 (sáb a seg) · horário e estádio
   a definir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-13-lib@fla2027
@@ -757,7 +817,8 @@ SUMMARY:Libertadores · semifinal (ida) (prov.)
 DESCRIPTION:Libertadores · data provisória/data-base\nAdversário: a de
  finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
  o de semana\nEu vou?: Local a definir\nSe classificar
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-16-bra@fla2027
@@ -770,7 +831,8 @@ DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Cori
  deste (fora do RJ)\nMando: Visitante\nDia: fim de semana\nEu vou?: Muito
   provável (80%)\nBrasileirão · rodada 32 · 16\, 17 ou 18/10 (sáb a
  seg) · horário e estádio a definir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-20-lib@fla2027
@@ -781,7 +843,8 @@ SUMMARY:Libertadores · semifinal (volta) (prov.)
 DESCRIPTION:Libertadores · data provisória/data-base\nAdversário: a de
  finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: mei
  o de semana\nEu vou?: Local a definir\nSe classificar
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-23-bra@fla2027
@@ -794,7 +857,8 @@ DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Bahi
  Mando: Mandante\nDia: fim de semana\nEu vou?: Certo (100%)\nBrasileirão
   · rodada 33 · 23\, 24 ou 25/10 (sáb a seg) · horário e estádio a
  definir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-27-bra@fla2027
@@ -807,7 +871,8 @@ DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Novo
   · Sudeste (fora do RJ)\nMando: Visitante\nDia: meio de semana\nEu vou?
  : Possível (40%)\nBrasileirão · rodada 34 · 27 ou 28/10 (qua/qui) ·
   horário e estádio a definir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-31-cdb@fla2027
@@ -818,7 +883,8 @@ SUMMARY:Copa do Brasil · semifinal\, ida (prov.)
 DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a
  definir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: f
  im de semana\nEu vou?: Local a definir\nSe classificar
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-11-03-bra@fla2027
@@ -831,7 +897,8 @@ DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Cori
  J\nMando: Mandante\nDia: meio de semana\nEu vou?: Certo (100%)\nBrasilei
  rão · rodada 35 · 03 ou 04/11 (qua/qui) · horário e estádio a defi
  nir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-11-07-cdb@fla2027
@@ -842,7 +909,8 @@ SUMMARY:Copa do Brasil · semifinal\, volta (prov.)
 DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a
  definir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: f
  im de semana\nEu vou?: Local a definir\nSe classificar
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-11-20-bra@fla2027
@@ -855,7 +923,8 @@ DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Red
  confirmar) · Sudeste (fora do RJ)\nMando: Visitante\nDia: fim de semana
  \nEu vou?: Muito provável (80%)\nBrasileirão · rodada 36 · 20\, 21 o
  u 22/11 (sáb a seg) · horário e estádio a definir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-11-27-lib@fla2027
@@ -866,7 +935,8 @@ SUMMARY:Final da Libertadores (prov.)
 DESCRIPTION:Libertadores · data provisória/data-base\nAdversário: a de
  finir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: fim
   de semana\nEu vou?: Local a definir\nSe classificar · jogo único
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-11-27-bra@fla2027
@@ -879,7 +949,8 @@ DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: São
  este (fora do RJ)\nMando: Visitante\nDia: fim de semana\nEu vou?: Muito
  provável (80%)\nBrasileirão · rodada 37 · 27 ou 28/11 (sáb/dom) ·
  horário e estádio a definir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-12-01-bra@fla2027
@@ -891,7 +962,8 @@ DESCRIPTION:Brasileirão · data provisória/data-base\nAdversário: Atl
  ético-MG\nHorário: a definir\nLocal: Rio de Janeiro (RJ) (a confirmar)
   · RJ\nMando: Mandante\nDia: meio de semana\nEu vou?: Certo (100%)\nBra
  sileirão · rodada 38 · 01/12 (qua) · horário e estádio a definir
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-12-05-cdb@fla2027
@@ -902,6 +974,7 @@ SUMMARY:Final da Copa do Brasil (se classificar)
 DESCRIPTION:Copa do Brasil · data provisória/data-base\nAdversário: a
  definir\nHorário: a definir\nLocal: a definir\nMando: a definir\nDia: f
  im de semana\nEu vou?: Local a definir\nJogo único · se classificar
-TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 END:VEVENT
 END:VCALENDAR
