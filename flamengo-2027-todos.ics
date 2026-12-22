@@ -64,13 +64,15 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-24-sup@fla2027
-DTSTAMP:20261213T120000Z
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
+DTSTAMP:20261222T213434Z
+LAST-MODIFIED:20261222T213434Z
+SEQUENCE:1
+DTSTART:20270124T190000Z
+DTEND:20270124T210000Z
 SUMMARY:Supercopa Rei: Flamengo x Palmeiras
-DESCRIPTION:Supercopa do Brasil\nAdversário: Palmeiras\nHorário: a defi
- nir\nLocal: a definir\nMando: Campo neutro\nDia: fim de semana\nEu vou?:
-  Local a definir\nJogo único · local a definir
+DESCRIPTION:Supercopa do Brasil\nAdversário: Palmeiras\nHorário: 16:00 (h
+ orário de Brasília)\nLocal: Estádio Mané Garrincha\, Brasília (DF)\nM
+ ando: Campo neutro\nDia: fim de semana\nJogo único · data confirmada
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
