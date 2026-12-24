@@ -9,58 +9,68 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:2027-01-13-car@fla2027
-DTSTAMP:20261213T120000Z
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
-SUMMARY:Flamengo x Boavista (prov.)
-DESCRIPTION:Carioca · data provisória/data-base\nAdversário: Boavista
- \nHorário: a definir\nLocal: Mangueirão\, Belém (PA) (a confirmar) ·
-  Fora do Sudeste\nMando: Mandante\nDia: meio de semana\nEu vou?: Pouquí
- ssimo provável (5%)\nCarioca · 1ª rodada · jogo em Belém (PA)\, man
- do vendido · aguarda confirmação da FERJ · horário a definir
-STATUS:CONFIRMED
 TRANSP:OPAQUE
+DTSTAMP:20261224T001805Z
+LAST-MODIFIED:20261224T001805Z
+SEQUENCE:2
+DTSTART:20270115T003000Z
+DTEND:20270115T023000Z
+SUMMARY:Flamengo x Boavista
+LOCATION:Mangueirão\, Belém (PA)
+DESCRIPTION:Carioca · Taça Guanabara · 1ª rodada\nAdversário: Boavista
+ \nHorário: 21:30 (Brasília)\nLocal: Mangueirão\, Belém (PA) (aguardand
+ o laudo técnico)\nMando: Mandante (mando vendido)\nDia: quinta-feira\nEu
+  vou?: Pouquíssimo provável (5%)\nTabela oficial FERJ · 24/12/2026
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-17-car@fla2027
-DTSTAMP:20261213T120000Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-SUMMARY:Portuguesa x Flamengo (prov.)
-DESCRIPTION:Carioca · data provisória/data-base\nAdversário: Portugues
- a\nHorário: a definir\nLocal: Arena da Amazônia\, Manaus (AM) (a confi
- rmar) · Fora do Sudeste\nMando: Visitante\nDia: fim de semana\nEu vou?:
-  Pouquíssimo provável (5%)\nCarioca · 2ª rodada · jogo em Manaus (A
- M) · aguarda confirmação da FERJ · horário a definir
-STATUS:CONFIRMED
 TRANSP:OPAQUE
+DTSTAMP:20261224T001805Z
+LAST-MODIFIED:20261224T001805Z
+SEQUENCE:2
+DTSTART:20270117T210000Z
+DTEND:20270117T230000Z
+SUMMARY:Portuguesa x Flamengo
+LOCATION:Arena da Amazônia\, Manaus (AM)
+DESCRIPTION:Carioca · Taça Guanabara · 2ª rodada\nAdversário: Portugue
+ sa\nHorário: 18:00 (Brasília)\nLocal: Arena da Amazônia\, Manaus (AM) (
+ aguardando laudo técnico)\nMando: Visitante\nDia: domingo\nEu vou?: Pouco
+  provável (25%)\nTabela oficial FERJ · 24/12/2026
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-20-car@fla2027
-DTSTAMP:20261213T120000Z
-DTSTART;VALUE=DATE:20270120
-DTEND;VALUE=DATE:20270121
-SUMMARY:Americano x Flamengo (prov.)
-DESCRIPTION:Carioca · data provisória/data-base\nAdversário: Americano
- \nHorário: a definir\nLocal: Kleber Andrade\, Cariacica (ES) (a confirm
- ar) · Sudeste (fora do RJ)\nMando: Visitante\nDia: meio de semana\nEu v
- ou?: Pouquíssimo provável (5%)\nCarioca · 3ª rodada · jogo em Caria
- cica (ES) · aguarda confirmação da FERJ · horário a definir
-STATUS:CONFIRMED
 TRANSP:OPAQUE
+DTSTAMP:20261224T001805Z
+LAST-MODIFIED:20261224T001805Z
+SEQUENCE:2
+DTSTART:20270121T003000Z
+DTEND:20270121T023000Z
+SUMMARY:Americano x Flamengo
+LOCATION:Kleber Andrade\, Cariacica (ES)
+DESCRIPTION:Carioca · Taça Guanabara · 3ª rodada\nAdversário: American
+ o\nHorário: 21:30 (Brasília)\nLocal: Kleber Andrade\, Cariacica (ES) (ag
+ uardando laudo técnico)\nMando: Visitante\nDia: quarta-feira\nEu vou?: Po
+ ssível (40%)\nTabela oficial FERJ · 24/12/2026
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-23-car@fla2027
-DTSTAMP:20261213T120000Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-SUMMARY:Flamengo x Madureira (prov.)
-DESCRIPTION:Carioca · data provisória/data-base\nAdversário: Madureira
- \nHorário: a definir\nLocal: Maracanã (a confirmar) · RJ\nMando: Mand
- ante\nDia: fim de semana\nEu vou?: Certo (100%)\nCarioca · 4ª rodada
- · data a definir pela FERJ (janela 23–24/01\; Supercopa em 24/01)
-STATUS:CONFIRMED
 TRANSP:OPAQUE
+DTSTAMP:20261224T001805Z
+LAST-MODIFIED:20261224T001805Z
+SEQUENCE:2
+DTSTART:20270125T230000Z
+DTEND:20270126T010000Z
+SUMMARY:Flamengo x Madureira (a confirmar)
+LOCATION:Maracanã\, Rio de Janeiro (RJ)
+DESCRIPTION:Carioca · Taça Guanabara · 4ª rodada\nAdversário: Madureir
+ a\nHorário: 20:00 (Brasília)\nLocal: Maracanã\, Rio de Janeiro (RJ) (pa
+ rtida 20 a confirmar pela FERJ/PM)\nMando: Mandante\nDia: segunda-feira\nE
+ u vou?: Certo (100%)\nTabela oficial FERJ · 24/12/2026 · partida sujeita
+  a confirmação
+STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-24-sup@fla2027
@@ -92,16 +102,19 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-30-car@fla2027
-DTSTAMP:20261213T120000Z
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
-SUMMARY:Botafogo x Flamengo (prov.)
-DESCRIPTION:Carioca · data provisória/data-base\nAdversário: Botafogo
- \nHorário: a definir\nLocal: Nilton Santos (a confirmar) · RJ\nMando:
- Visitante\nDia: fim de semana\nEu vou?: Certo (100%)\nCarioca · 5ª rod
- ada · dia 30 ou 31/01 e horário a definir
-STATUS:CONFIRMED
 TRANSP:OPAQUE
+DTSTAMP:20261224T001805Z
+LAST-MODIFIED:20261224T001805Z
+SEQUENCE:2
+DTSTART:20270131T210000Z
+DTEND:20270131T230000Z
+SUMMARY:Botafogo x Flamengo
+LOCATION:Estádio Nilton Santos\, Rio de Janeiro (RJ)
+DESCRIPTION:Carioca · Taça Guanabara · 5ª rodada\nAdversário: Botafogo
+ \nHorário: 18:00 (Brasília)\nLocal: Estádio Nilton Santos\, Rio de Jane
+ iro (RJ) (aguardando laudo técnico)\nMando: Visitante\nDia: domingo\nEu v
+ ou?: Certo (100%)\nTabela oficial FERJ · 24/12/2026
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-03-bra@fla2027
@@ -119,16 +132,19 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-06-car@fla2027
-DTSTAMP:20261213T120000Z
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-SUMMARY:Flamengo x Fluminense (prov.)
-DESCRIPTION:Carioca · data provisória/data-base\nAdversário: Fluminens
- e\nHorário: a definir\nLocal: Maracanã (a confirmar) · RJ\nMando: Man
- dante\nDia: fim de semana\nEu vou?: Certo (100%)\nCarioca · 6ª rodada
- · dia 6 ou 7/02 e horário a definir
-STATUS:CONFIRMED
 TRANSP:OPAQUE
+DTSTAMP:20261224T001805Z
+LAST-MODIFIED:20261224T001805Z
+SEQUENCE:2
+DTSTART:20270206T193000Z
+DTEND:20270206T213000Z
+SUMMARY:Flamengo x Fluminense
+LOCATION:Maracanã\, Rio de Janeiro (RJ)
+DESCRIPTION:Carioca · Taça Guanabara · 6ª rodada\nAdversário: Fluminen
+ se\nHorário: 16:30 (Brasília)\nLocal: Maracanã\, Rio de Janeiro (RJ) (a
+ guardando laudo técnico)\nMando: Mandante\nDia: sábado\nEu vou?: Certo (
+ 100%)\nTabela oficial FERJ · 24/12/2026
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-10-bra@fla2027
@@ -146,16 +162,16 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-13-car@fla2027
-DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Carioca · quartas de final (jogo único) (se classificar)
-DESCRIPTION:Carioca · data provisória/data-base\nAdversário: a definir
- \nHorário: a definir\nLocal: RJ\nMando: a definir\nDia: fim de semana\n
- Eu vou?: Certo (100%)\n13–14/02 · se classificar · adversário e est
- ádio após a Taça Guanabara
-STATUS:CONFIRMED
 TRANSP:OPAQUE
+DTSTAMP:20261224T001805Z
+LAST-MODIFIED:20261224T001805Z
+SEQUENCE:1
+DESCRIPTION:Janela oficial: 13–14/02 · quartas\, jogo único · se class
+ ificar · adversário\, horário e estádio a definir
+STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-17-bra@fla2027
@@ -173,15 +189,16 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-20-car@fla2027
-DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Carioca · semifinal\, ida (se classificar)
-DESCRIPTION:Carioca · data provisória/data-base\nAdversário: a definir
- \nHorário: a definir\nLocal: RJ\nMando: a definir\nDia: fim de semana\n
- Eu vou?: Certo (100%)\n20–21/02 · se classificar
-STATUS:CONFIRMED
 TRANSP:OPAQUE
+DTSTAMP:20261224T001805Z
+LAST-MODIFIED:20261224T001805Z
+SEQUENCE:1
+DESCRIPTION:Janela oficial: 20–21/02 · semifinal\, ida · se classificar
+  · adversário\, horário e estádio a definir
+STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-24-cdb@fla2027
@@ -198,15 +215,16 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-27-car@fla2027
-DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Carioca · semifinal\, volta (se classificar)
-DESCRIPTION:Carioca · data provisória/data-base\nAdversário: a definir
- \nHorário: a definir\nLocal: RJ\nMando: a definir\nDia: fim de semana\n
- Eu vou?: Certo (100%)\n27–28/02 · se classificar
-STATUS:CONFIRMED
 TRANSP:OPAQUE
+DTSTAMP:20261224T001805Z
+LAST-MODIFIED:20261224T001805Z
+SEQUENCE:1
+DESCRIPTION:Janela oficial: 27–28/02 · semifinal\, volta · se classific
+ ar · adversário\, horário e estádio a definir
+STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-03-cdb@fla2027
@@ -222,15 +240,16 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-06-car@fla2027
-DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Carioca · final (jogo único) (se classificar)
-DESCRIPTION:Carioca · data provisória/data-base\nAdversário: a definir
- \nHorário: a definir\nLocal: RJ\nMando: a definir\nDia: fim de semana\n
- Eu vou?: Certo (100%)\n06–07/03 · se classificar
-STATUS:CONFIRMED
 TRANSP:OPAQUE
+DTSTAMP:20261224T001805Z
+LAST-MODIFIED:20261224T001805Z
+SEQUENCE:1
+DESCRIPTION:Janela oficial: 06–07/03 · final\, jogo único · se classif
+ icar · horário e estádio a definir
+STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-10-bra@fla2027
